@@ -1,0 +1,72 @@
+.gate {
+  min-height: 90dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(ellipse at top, #eefaf5, white 70%);
+}
+.gate form {
+  width: min(100%, 340px);
+  display: grid;
+  gap: 14px;
+}
+.gate .brand {
+  justify-self: center;
+  margin-bottom: 22px;
+}
+.gate label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+.gate input,
+.transfer input {
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: white;
+  width: 100%;
+  min-width: 0;
+  font-size: 16px;
+  padding: 14px 18px;
+}
+.gate .error {
+  color: #ae5723;
+  font-size: 14px;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.pair button {
+  padding: 0 6px;
+}
+.signout {
+  margin-top: 14px;
+  gap: 7px;
+}
+.transfer {
+  text-align: center;
+  margin-top: 18px;
+}
+.transfer input,
+.transfer output {
+  display: block;
+  margin: 20px 0 16px;
+  text-align: center;
+  font-size: clamp(24px, 7vw, 34px);
+  font-weight: 700;
+  letter-spacing: 0.23em;
+  text-indent: 0.23em;
+  font-variant-numeric: tabular-nums;
+  color: var(--deep);
+  background: #f4faf7;
+  border-radius: 16px;
+  padding: 16px 4px;
+  user-select: all;
+}
+.transfer input::placeholder {
+  color: #abc3b9;
+}

@@ -1,0 +1,142 @@
+[
+  ["预约看房","Setting up an apartment tour","租赁专员","看房人",[
+    "Oak Street Apartments. This is Amy.|这里是橡树街公寓，我是艾米。",
+    "Hi, I'm calling about the one-bedroom on your website.|你好，我想问问你们网站上那套一居室。",
+    "It's still available. When are you looking to move in?|那套还在。你打算什么时候入住？",
+    "Around May first. Is parking included in the rent?|五月一号左右。房租里包含停车费吗？",
+    "One spot is included. Would you like to see the place?|包含一个车位。你想来看看房吗？",
+    "Yes, could I come by after work on Thursday?|想，我周四下班后能过去吗？",
+    "Sure. I can meet you in the lobby at six.|可以。六点我在大堂等你。",
+    "Six works for me. See you in the lobby!|六点我可以。到时候大堂见！"
+  ],[
+    ["I'm calling about ___.","说明你打来是想问那套开间公寓","I'm calling about the studio apartment."],
+    ["Is ___ included in the rent?","问房租包不包水费","Is water included in the rent?"],
+    ["Could I come by ___?","问周六早上能不能过去","Could I come by on Saturday morning?"]
+  ],["说明想看的房型和入住时间","问清房租包含的项目","约定看房时间和见面地点"]],
+  ["和房东谈续租","Renewing a lease","房东","租客",[
+    "Your lease ends in June. Are you thinking of staying?|你的租约六月到期。你打算继续住吗？",
+    "I'd like to stay, but I might move for work in January.|我想继续住，不过一月份可能会因为工作搬走。",
+    "We usually do a full year. How long do you need?|我们一般是一年一签。你需要租多久？",
+    "Would you be open to a six-month lease?|你愿意签半年的租约吗？",
+    "I could do that for an extra fifty dollars a month.|可以，不过每月得多收五十美元。",
+    "So that would be fifteen fifty a month, right?|那就是每月一千五百五十美元，对吧？",
+    "That's right. I can send you the new lease tonight.|没错。我今晚可以把新租约发给你。",
+    "Thanks. I'll look it over and get back to you tomorrow.|谢谢。我仔细看一下，明天回复你。"
+  ],[
+    ["I'd like to stay, but ___.","表示想继续住，但房租有点高","I'd like to stay, but the rent is a little high."],
+    ["Would you be open to ___?","问对方能否接受按月续租","Would you be open to a month-to-month lease?"],
+    ["I'll look it over and get back to you ___.","说看过后周五前回复","I'll look it over and get back to you by Friday."]
+  ],["解释为什么不想续租一整年","提出希望的租期并确认月租","约定回复时间"]],
+  ["和室友分家务","Splitting up chores","室友","合租人",[
+    "Hey, the kitchen's getting a little messy.|哎，厨房有点乱了。",
+    "Yeah. How about we split up the chores?|是啊。我们分一下家务怎么样？",
+    "Good idea. I don't mind doing the dishes.|好主意。我可以洗碗。",
+    "Great. I can wipe down the counters and sweep the floor.|好，那我来擦台面、扫地。",
+    "What should we do about the trash?|倒垃圾怎么安排？",
+    "Let's take turns with the trash. I'll go first tonight.|咱俩轮流吧。今晚我倒。",
+    "Sounds good. Should we switch jobs next week?|行。下周要不要换一下分工？",
+    "Sure. Let's put a list on the fridge so we remember.|好啊。咱们把清单贴冰箱上，免得忘了。"
+  ],[
+    ["How about we ___?","提议一起打扫浴室","How about we clean the bathroom together?"],
+    ["I can ___.","主动提出拖厨房地板","I can mop the kitchen floor."],
+    ["Let's take turns with ___.","提议轮流洗衣服","Let's take turns with the laundry."]
+  ],["提出分担家务","认领两项具体家务","商量轮换方式"]],
+  ["报修厨房漏水","Reporting a kitchen leak","公寓维修员","住户",[
+    "Maintenance desk. What's going on?|这里是维修处。遇到什么问题了？",
+    "Hi, there's a leak under my kitchen sink.|你好，我家厨房水槽下面漏水了。",
+    "Does it leak all the time or just when you run the water?|是一直漏，还是只有开水龙头时才漏？",
+    "Only when I run the water. I've put a bucket under it.|只有我开水龙头时才漏。我已经在下面放了个桶。",
+    "Got it. What unit are you in?|明白了。你住哪一户？",
+    "I'm in 3B. Could someone come by this afternoon?|我住三楼B室。今天下午能派人来看看吗？",
+    "We can be there between two and four. Will you be home?|我们两点到四点之间能到。你在家吗？",
+    "Yes, I'll be home. Please knock when you get here.|在，我会在家。到了请敲门。"
+  ],[
+    ["There's a leak ___.","说浴缸旁边漏水","There's a leak next to the bathtub."],
+    ["Only when I ___.","说明只在使用洗碗机时才漏","Only when I use the dishwasher."],
+    ["Could someone come by ___?","问明天中午前能否派人来","Could someone come by before noon tomorrow?"]
+  ],["描述漏水的位置和发生条件","提供房号","约好上门维修时间"]],
+  ["请邻居调低音量","Asking a neighbor to turn it down","隔壁邻居","住户",[
+    "Oh, hey! Is everything okay?|噢，你好！有什么事吗？",
+    "Hey, sorry to bother you. I live right next door.|你好，抱歉打扰了。我就住在隔壁。",
+    "Oh, are we being too loud?|哦，是我们太吵了吗？",
+    "The music's coming through the wall. Could you turn it down a bit?|隔着墙都听得到音乐。能稍微调小点声吗？",
+    "Of course. I didn't realize you could hear it.|当然。我没想到你那边能听见。",
+    "Thanks. I have to be up at five tomorrow.|谢谢。我明天五点就得起床。",
+    "I'll move the speaker away from the wall, too.|我也会把音箱挪远点，不靠着墙放。",
+    "That would really help. Thanks for understanding.|那就太好了。谢谢你理解。"
+  ],[
+    ["I live ___.","说明自己住在楼下","I live downstairs."],
+    ["Could you ___ a bit?","请对方把电视声音稍微调小一点","Could you turn the TV down a bit?"],
+    ["I have to be up at ___.","说明周日六点半就得起床","I have to be up at six thirty on Sunday."]
+  ],["礼貌说明自己住在哪里","描述噪音的影响并提出请求","感谢邻居配合"]],
+  ["预订搬家电梯","Reserving the service elevator","大楼管理员","新住户",[
+    "Welcome to Maple Towers! How can I help?|欢迎来枫树公寓！有什么可以帮你？",
+    "I'm moving in on Saturday. Do I need to reserve the elevator?|我周六搬进来。需要预订电梯吗？",
+    "Yes, we book the service elevator in two-hour blocks.|要的。货梯每次可以订两个小时。",
+    "Is there a slot open around ten in the morning?|上午十点左右还有空档吗？",
+    "Ten's taken, but we have noon to two.|十点已经订出去了，不过中午十二点到两点还有空。",
+    "I'll take that one. Where should the truck park?|我就订那个时间吧。搬家车应该停哪儿？",
+    "Out back, by the loading dock. What name should I put down?|停后面的装卸区旁边。预约留什么名字？",
+    "Sam Lee, unit 808. I'll tell the movers to use the back entrance.|萨姆·李，808室。我会告诉搬家师傅从后门进。"
+  ],[
+    ["I'm moving in ___.","说明下周一搬进来","I'm moving in next Monday."],
+    ["Is there a slot open ___?","问下午三点以后还有没有空档","Is there a slot open after three this afternoon?"],
+    ["Where should ___ park?","问送货司机应该把车停在哪儿","Where should the delivery driver park?"]
+  ],["说明搬家日期","协商并预订货梯时段","确认搬家车的停车位置"]],
+  ["找不到已送达的包裹","Tracking down a missing package","公寓前台","住户",[
+    "Hi there. Are you here to pick something up?|你好，你是来取东西的吗？",
+    "Yes. My package is marked as delivered, but it's not in the mailroom.|对。我的包裹显示已送达，可收发室里没有。",
+    "Do you know when it arrived?|你知道包裹什么时候到的吗？",
+    "The app says it got here around noon yesterday.|应用上说是昨天中午左右到的。",
+    "We keep some larger boxes behind the desk. What does it look like?|有些大箱子我们放在前台后面了。你的包裹长什么样？",
+    "It's a long brown box with blue tape on it.|是个棕色的长箱子，上面贴着蓝色胶带。",
+    "I think I've got it. Can I see your ID?|我应该找到了。能看一下你的证件吗？",
+    "Sure, here you go. That's my name on the label.|当然，给你。标签上就是我的名字。"
+  ],[
+    ["It's not in ___.","说包裹不在储物柜里","It's not in the locker."],
+    ["The app says it got here ___.","说应用显示今天早上九点送达","The app says it got here at nine this morning."],
+    ["It's a ___ with blue tape on it.","描述一个贴有蓝色胶带的白色袋子","It's a white bag with blue tape on it."]
+  ],["说明包裹显示送达却未找到","提供送达时间和外包装特征","配合核对收件人信息"]],
+  ["咨询公寓养宠物规定","Asking about the pet policy","物业经理","租客",[
+    "You had a question about our pet policy?|你想问问我们这里养宠物的规定？",
+    "Yes, I'm thinking about adopting a cat. Are cats allowed here?|是的，我打算领养一只猫。这里可以养猫吗？",
+    "Yes, up to two per apartment.|可以，每户最多两只。",
+    "Is there an extra fee for pets?|养宠物要额外收费吗？",
+    "It's twenty dollars a month per pet, and there's a one-time deposit.|每只每月二十美元，另外还要一次性交一笔押金。",
+    "How much is the deposit, and is it refundable?|押金是多少？能退吗？",
+    "It's two hundred dollars. You get it back if there's no damage.|两百美元。如果没有造成损坏，就可以退。",
+    "Got it. Could you email me the pet agreement?|明白了。能把宠物协议发到我邮箱吗？"
+  ],[
+    ["I'm thinking about ___.","说明自己正考虑养一只小狗","I'm thinking about getting a small dog."],
+    ["Is there an extra fee for ___?","询问养第二只猫是否要另外收费","Is there an extra fee for a second cat?"],
+    ["Could you email me ___?","请对方把大楼规定发到邮箱","Could you email me the building rules?"]
+  ],["确认是否能养想养的宠物","问清月费和押金","索取书面规定"]],
+  ["洗衣机扣费却没启动","Getting a laundry refund","洗衣房客服","住户",[
+    "Laundry support. How can I help you today?|这里是洗衣服务客服。有什么能帮你？",
+    "The washer charged me, but it never started.|洗衣机扣了我的钱，却一直没启动。",
+    "Can you read me the machine number on the front?|能告诉我机器正面的编号吗？",
+    "It's W twelve, in the basement at 25 Park Avenue.|编号是W12，在公园大道25号的地下室。",
+    "Thanks. Did you pay with a card or through the app?|谢谢。你是刷卡还是用应用付的款？",
+    "I paid through the app. Could I get my money back?|我用应用付的。能把钱退给我吗？",
+    "I just put three dollars back in your account. Please use another washer.|我刚把三美元退到你的账户了。请换一台洗衣机。",
+    "I see the credit now. Thanks for sorting that out.|我看到退款了。谢谢你帮忙处理。"
+  ],[
+    ["The ___ charged me, but it never started.","说明烘干机扣费后没启动","The dryer charged me, but it never started."],
+    ["I paid ___.","说明是用信用卡付的钱","I paid with a credit card."],
+    ["Could I get ___?","询问能否拿回多扣的两美元","Could I get the extra two dollars back?"]
+  ],["说明机器故障和扣费情况","提供设备编号和付款方式","提出退款请求并核实结果"]],
+  ["搬走前约退房检查","Scheduling a move-out inspection","房东","即将搬走的租客",[
+    "How's the packing going? Are you still moving out on Friday?|东西收拾得怎么样？还是周五搬走吗？",
+    "Yes, the movers will be done by noon. Can we do a walk-through after that?|对，搬家师傅中午前能搬完。之后我们能一起检查一下房子吗？",
+    "I can come by at two. Will the place be empty by then?|我两点可以过去。到时候房子能腾空吗？",
+    "Yes, except for the desk that came with the apartment.|能，只剩下房子原来配的书桌。",
+    "Perfect. Please leave the desk where it is.|很好。书桌就留在原处吧。",
+    "Should I give you the keys during the walk-through?|检查房子时我把钥匙交给你吗？",
+    "Yes, and I'll need your new address for the deposit check.|对，我还需要你的新地址，好寄退押金的支票。",
+    "I'll bring both sets of keys and text you my new address today.|两套钥匙我都会带上，新地址今天发短信给你。"
+  ],[
+    ["The movers will be done by ___.","说明搬家师傅三点前能搬完","The movers will be done by three."],
+    ["Can we do a walk-through ___?","提议周六上午一起检查房子","Can we do a walk-through on Saturday morning?"],
+    ["Should I give you ___ during the walk-through?","询问检查时是否要交还车库遥控器","Should I give you the garage remote during the walk-through?"]
+  ],["确认搬空时间并约退房检查","问清钥匙如何交还","商量如何提供新地址"]]
+]

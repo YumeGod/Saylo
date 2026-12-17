@@ -1,0 +1,142 @@
+[
+  ["向教授请教作业难点","Asking for help during office hours","教授","学生",[
+    "Come in! What are you working on today?|请进！今天在做什么呢？",
+    "I'm stuck on question four of the homework.|我做作业时卡在第四题了。",
+    "Which part is giving you trouble?|具体是哪部分有困难？",
+    "I can make the graph, but I'm not sure how to explain it.|图我会画，但不太确定该怎么解释。",
+    "Start by telling me what happens when the temperature goes up.|先说说看，温度升高的时候会发生什么？",
+    "More people buy ice cream. Should I include numbers, too?|买冰激凌的人多了。也要写出具体数字吗？",
+    "Yes. Pick two days and compare the sales figures.|对。选两天，比较一下销售数字。",
+    "Okay, so I should describe the pattern and give an example.|明白了，所以我要描述这个规律，再举个例子。"
+  ],[
+    ["I'm stuck on ___.","说自己卡在练习的最后一部分","I'm stuck on the last part of the exercise."],
+    ["I can make the graph, but I'm not sure how to ___.","说会画图，但不知道怎么给坐标轴加标签","I can make the graph, but I'm not sure how to label the axes."],
+    ["Should I include ___, too?","问是否也需要附上一张表格","Should I include a table, too?"]
+  ],["指出卡在哪道题","描述会做的部分和困惑","确认下一步该怎么做"]],
+  ["咨询下学期选课","Planning next semester's classes","学业顾问","学生",[
+    "Have you decided what to take next semester?|你决定下学期选什么课了吗？",
+    "I'm trying to choose between psychology and sociology.|我在心理学和社会学之间犹豫。",
+    "What do you want to learn more about?|你更想了解哪方面的内容？",
+    "I'm interested in how people learn and remember things.|我对人们如何学习和记忆感兴趣。",
+    "Intro to Psychology sounds like a good fit for you.|听起来心理学导论很适合你。",
+    "Do I need to take any other classes first?|我需要先修其他课程吗？",
+    "No, it's open to everyone. There's a morning section and an afternoon one.|不用，所有人都能选。上午和下午各有一个班。",
+    "I'll go with the afternoon one. I work mornings.|我选下午的班吧。我上午要上班。"
+  ],[
+    ["I'm trying to choose between ___.","说你在历史和艺术之间拿不定主意","I'm trying to choose between history and art."],
+    ["I'm interested in ___.","表示对儿童发展感兴趣","I'm interested in child development."],
+    ["I'll go with ___.","决定选上午的班","I'll go with the morning section."]
+  ],["说出两门备选课程和自己的兴趣","询问先修要求","选择合适的上课时段"]],
+  ["满员后申请候补","Joining a class waitlist","课程协调员","想选课的学生",[
+    "Hi, are you here about registration?|你好，你是来咨询选课的吗？",
+    "Yes, I'd like to take Biology 101, but the class is full.|是的，我想选生物学101，可是已经满员了。",
+    "A few students usually drop it in the first week.|第一周通常会有几个学生退课。",
+    "Is there a waitlist I can join?|我能加入候补名单吗？",
+    "Yes. Click the blue button next to the class in the student portal.|能。在学生系统里点课程旁边的蓝色按钮就行。",
+    "How will I know if a spot opens up?|有空位的时候我怎么知道？",
+    "You'll get an email. You'll have one day to claim the spot.|你会收到邮件，有一天时间确认这个名额。",
+    "Got it. I'll sign up today and keep an eye on my email.|明白了。我今天就报名候补，留意邮件。"
+  ],[
+    ["I'd like to take ___.","表示想选西班牙语入门课","I'd like to take Beginning Spanish."],
+    ["Is there ___ I can join?","问有没有可以加入的晚间班","Is there an evening section I can join?"],
+    ["How will I know if ___?","问怎么得知是否已经选上课","How will I know if I got into the class?"]
+  ],["说明想选的课程和遇到的问题","询问如何加入候补名单","确认通知方式和后续安排"]],
+  ["缺课后向同学借笔记","Catching up on a missed class","同班同学","缺课的学生",[
+    "Hey, I didn't see you in class yesterday. Everything okay?|嘿，昨天上课没看到你。没事吧？",
+    "Yeah, I had a dentist appointment. What did I miss?|没事，我去看牙了。昨天讲了什么？",
+    "We went over chapter five and started a new project.|我们过了一遍第五章，还开始了一个新项目。",
+    "Could I take a picture of your notes?|我能拍一下你的笔记吗？",
+    "Sure. I'll send you the project instructions, too.|当然。我也把项目说明发给你。",
+    "Thanks! Is anything due before the next class?|谢谢！下节课前有什么要交的吗？",
+    "Just a short paragraph about your topic. It's due Thursday night.|只要交一小段选题介绍，周四晚上截止。",
+    "Good to know. I'll write it tonight so I don't forget.|还好问了你。我今晚就写，免得忘了。"
+  ],[
+    ["I had ___.","解释昨天有一场工作面试","I had a job interview."],
+    ["Could I take a picture of ___?","问能否拍一下阅读清单","Could I take a picture of the reading list?"],
+    ["Is anything due ___?","问周末前有什么要交的","Is anything due before the weekend?"]
+  ],["说明缺课原因并询问上课内容","礼貌地借看笔记","确认作业及截止时间"]],
+  ["给小组展示分工","Dividing up a group presentation","小组成员","小组成员",[
+    "Our presentation's next week. How should we split it up?|我们下周就要做展示了。怎么分工好？",
+    "I can handle the introduction. Could you cover the main findings?|我可以负责开场。你能讲主要发现吗？",
+    "Sure. Who's going to put the slides together?|没问题。谁来整合幻灯片？",
+    "I'll do that if you send me your charts by Wednesday.|你周三前把图表发给我的话，我来整合。",
+    "That works. Do you think we need to practice together?|可以。你觉得我们需要一起排练吗？",
+    "Definitely. How about meeting in the library on Friday?|当然。周五在图书馆碰头怎么样？",
+    "I'm free after three. Can we do a full run-through then?|我三点后有空。到时候能完整排练一遍吗？",
+    "Let's meet at three thirty. I'll bring my laptop and a timer.|咱们三点半见。我会带上笔记本电脑和计时器。"
+  ],[
+    ["I can handle ___.","主动负责结尾部分","I can handle the conclusion."],
+    ["I'll do that if you send me ___ by Wednesday.","答应帮忙，条件是周三前把照片发来","I'll do that if you send me the photos by Wednesday."],
+    ["How about meeting ___?","提议周二午饭后在学生中心碰面","How about meeting at the student center after lunch on Tuesday?"]
+  ],["分配两人的展示内容","约定提交材料的时间","敲定排练的时间地点"]],
+  ["在图书馆预订讨论室","Booking a study room","图书管理员","学生",[
+    "Hi! What can I help you find?|你好！想找点什么？",
+    "We're looking for a quiet room for a group study session.|我们想找一间安静的房间一起学习。",
+    "How many people are in your group?|你们一共有几个人？",
+    "There are five of us. We'd like a room with a whiteboard.|我们有五个人。想要一间有白板的房间。",
+    "Room 204 has one. It's free from four to six today.|204室有白板，今天四点到六点没人用。",
+    "Could I book it for those two hours?|我能预订这两个小时吗？",
+    "Of course. I'll need your student ID. You can borrow markers here, too.|当然。需要你的学生证。这里也能借白板笔。",
+    "Here's my ID. Could I borrow a couple of markers, please?|这是我的学生证。能借两支白板笔吗？"
+  ],[
+    ["We're looking for ___.","说你们在找一个适合练习演讲的地方","We're looking for a place to practice our speech."],
+    ["We'd like a room with ___.","表示想要带投影仪的房间","We'd like a room with a projector."],
+    ["Could I book it ___?","询问能否预订明天上午的时段","Could I book it for tomorrow morning?"]
+  ],["说明小组人数和设备需求","预订合适的时段","出示学生证并借用白板笔"]],
+  ["在写作中心修改论文","Getting feedback on an essay","写作辅导员","学生",[
+    "What would you like to work on in your essay today?|今天你想修改文章的哪个部分？",
+    "I'm not sure my main point is clear.|我不太确定自己的主要观点是否明确。",
+    "Can you tell me your main idea in one sentence?|你能用一句话告诉我你的核心观点吗？",
+    "I think the campus buses should run later at night.|我认为校园巴士晚上应该再晚些收车。",
+    "That's clear. Where do you say that in your draft?|这就很清楚。你在初稿的什么地方写到了这一点？",
+    "It's in the last paragraph. Should I move it to the beginning?|在最后一段。我应该把它挪到开头吗？",
+    "Try putting it at the end of the first paragraph. Then give your reasons.|试试放在第一段结尾，然后再讲理由。",
+    "That makes sense. I'll start with the students who work late.|有道理。我会先从工作到很晚的学生谈起。"
+  ],[
+    ["I'm not sure ___ is clear.","说你不确定第二段讲清楚了没有","I'm not sure the second paragraph is clear."],
+    ["I think ___ should run later at night.","表达地铁也应该延长夜间运营时间的观点","I think the subway should run later at night."],
+    ["Should I move it to ___?","问要不要把它挪到第三段","Should I move it to the third paragraph?"]
+  ],["说明写作上的困惑","用一句话概括文章观点","询问修改建议并说明修改计划"]],
+  ["在社团招新时了解活动","Checking out a campus club","摄影社成员","感兴趣的学生",[
+    "Hey! Want to hear about the photography club?|嗨！想了解一下摄影社吗？",
+    "Sure! I've never taken a photography class. Can beginners join?|好啊！我没上过摄影课。初学者可以加入吗？",
+    "Absolutely. We even have a workshop on phone photography next week.|当然。我们下周还有个手机摄影工作坊。",
+    "That's great. Do I need to bring anything besides my phone?|太好了。除了手机还要带什么吗？",
+    "Just your student ID. We're meeting outside the art building on Tuesday.|带上学生证就行。我们周二在艺术楼外面集合。",
+    "What time does it start? I have class until four.|几点开始？我四点才下课。",
+    "Four thirty. You can scan this code to sign up.|四点半。扫这个码就能报名。",
+    "Perfect, that gives me enough time. I'll sign up now.|正好，时间够我赶过去。我现在就报名。"
+  ],[
+    ["I've never ___.","说自己之前从没用过专业相机","I've never used a professional camera."],
+    ["Do I need to bring anything besides ___?","问除了笔记本电脑还需要带什么","Do I need to bring anything besides my laptop?"],
+    ["What time does ___ start?","问周末的外拍活动几点开始","What time does the weekend photo walk start?"]
+  ],["询问社团是否接受初学者","了解活动时间和所需物品","确认报名方式并表明意向"]],
+  ["申请延期交论文","Asking for an extension","任课老师","学生",[
+    "You wanted to talk about the paper due on Monday?|你想聊聊周一要交的论文？",
+    "Yes. Would it be possible to get a short extension?|是的。能不能稍微延长一下交稿时间？",
+    "What's going on? How far along are you?|遇到什么事了？目前进展怎么样？",
+    "I was sick for a few days. I've finished the research, but I still need to write the last section.|我病了几天。资料已经查完了，不过最后一部分还没写。",
+    "When do you think you can have it ready?|你觉得什么时候能写好？",
+    "Could I turn it in by Wednesday evening?|我能在周三晚上之前交吗？",
+    "Wednesday is fine. Please email me your draft today so I can see where you are.|周三可以。今天先把初稿发到我邮箱，让我看看进度。",
+    "Thank you. I'll send it right after class.|谢谢老师。我一下课就发给您。"
+  ],[
+    ["Would it be possible to ___?","礼貌询问能否多给一天时间","Would it be possible to have one more day?"],
+    ["I've finished ___, but I still need to write the last section.","说明已完成提纲，但还需要写最后一部分","I've finished the outline, but I still need to write the last section."],
+    ["Could I turn it in ___?","询问是否可以周五中午前提交","Could I turn it in by noon on Friday?"]
+  ],["礼貌申请延期并解释原因","说明已完成和未完成的工作","提出新截止时间并确认下一步"]],
+  ["在校内书店买二手教材","Buying a used textbook","校内书店店员","学生",[
+    "Do you need help finding a book?|需要帮忙找书吗？",
+    "Yes, I'm looking for the textbook for Econ 201.|是的，我想找经济学201这门课的教材。",
+    "Professor Lee's class? You'll need the eighth edition.|李教授的课吗？你需要第八版。",
+    "That's the one. Do you have any used copies?|对，就是那本。有二手的吗？",
+    "We have one left for forty dollars. A new copy is eighty.|还剩一本二手的，四十美元。新书是八十美元。",
+    "Does the used one come with an online access code?|二手的那本附带在线访问码吗？",
+    "No, but you can buy a code separately for ten dollars.|不带，不过可以花十美元单独买一个。",
+    "Then I'll take the used book and a code. That's fifty before tax, right?|那我要二手书，再买个访问码。税前一共五十美元，对吧？"
+  ],[
+    ["I'm looking for the textbook for ___.","说明在找统计学101的教材","I'm looking for the textbook for Statistics 101."],
+    ["Do you have any ___?","问有没有可出租的课本","Do you have any copies for rent?"],
+    ["Does the used one come with ___?","询问二手教材是否附练习册","Does the used one come with a workbook?"]
+  ],["说明课程并确认教材版本","询问二手书的价格和附带内容","选择购买方案并核对金额"]]
+]

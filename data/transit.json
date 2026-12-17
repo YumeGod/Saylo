@@ -1,0 +1,157 @@
+[
+  ["在街上问路","Asking for directions","路人","问路者",[
+    "Hi there. Do you need a hand with that map?|你好。看地图遇到困难了吗？",
+    "Yes, I'm trying to get to the public library.|是的，我要去公共图书馆。",
+    "Go straight for two blocks and turn left at the light.|直走两个街区，到红绿灯那里左转。",
+    "Is that the light by the pharmacy?|是药店旁边的红绿灯吗？",
+    "That's right. The library is on your right, just past the park.|对。过了公园，图书馆就在你右手边。",
+    "How far is it from here?|从这儿过去多远？",
+    "It's about a ten-minute walk.|步行大概十分钟。",
+    "So I turn left at the pharmacy and walk past the park. Thanks!|也就是在药店那里左转再走过公园。谢谢！"
+  ],[
+    ["I'm trying to get to ___.","告诉对方你在找最近的地铁站","I'm trying to get to the nearest subway station."],
+    ["Is that the light by ___?","确认是不是银行旁的红绿灯","Is that the light by the bank?"],
+    ["How far is it from ___?","询问目的地距离市政厅有多远","How far is it from City Hall?"]
+  ],["说清目的地并询问距离","确认转弯处的地标","复述路线并道谢"]],
+
+  ["和网约车司机确认上车点","Finding your rideshare","网约车司机","乘客",[
+    "Hi, this is Maya, your driver. I'm outside the mall. Where are you?|你好，我是你的司机玛雅。我在商场外面，你在哪里？",
+    "I'm by the main entrance, next to the bookstore.|我在正门，书店旁边。",
+    "I can't stop there. Can you meet me at the pickup zone?|那边不能停车。你能到上车区来吗？",
+    "Is that across from the food court?|是在美食广场对面吗？",
+    "Yes, look for the blue sign by the parking garage.|是的，找一下停车楼旁的蓝色标牌。",
+    "Okay, I'm heading over now. What kind of car should I look for?|好，我现在过去。你的车是什么样的？",
+    "I'm in a silver sedan with a bike rack on the back.|我开一辆银色轿车，后面有个自行车架。",
+    "I see you now. I'll be there in a minute.|看到你了。我马上就到。"
+  ],[
+    ["I'm by ___, next to the bookstore.","说自己在书店旁边的东门","I'm by the east entrance, next to the bookstore."],
+    ["Is that across from ___?","确认上车点是否在电影院对面","Is that across from the movie theater?"],
+    ["I'll be there in ___.","告诉司机三分钟后就到","I'll be there in three minutes."]
+  ],["说明自己所在的入口和地标","确认新的上车点及车辆外观","告知到达时间"]],
+
+  ["上公交前确认路线","Checking a bus route","公交司机","乘客",[
+    "Good morning! Where are you headed?|早上好！你要去哪里？",
+    "Does this bus go to the science museum?|这辆公交车到科学博物馆吗？",
+    "Yes, but you'll need to get off at Pine Street and walk a block.|到，不过你要在松树街下车，再走一个街区。",
+    "How many stops is that from here?|从这里过去有几站？",
+    "It's the fourth stop. I'll call it out for you.|是第四站。到时我会提醒你。",
+    "Thanks! Can I pay with my phone?|谢谢！能用手机付车费吗？",
+    "Sure. Just tap it on the reader by the door.|可以。在门边的读卡器上碰一下就行。",
+    "Great, thank you. I'll get off at Pine Street.|太好了，谢谢。我在松树街下车。"
+  ],[
+    ["Does this bus go to ___?","问这趟车是否去西雅图市中心","Does this bus go to downtown Seattle?"],
+    ["Can I pay with ___?","问能不能用这张交通卡付车费","Can I pay with this transit card?"],
+    ["I'll get off at ___.","确认在市场街下车","I'll get off at Market Street."]
+  ],["确认公交车是否到目的地","询问站数并确认下车站名","询问付款方式"]],
+
+  ["在地铁站问换乘","Changing subway lines","地铁站工作人员","乘客",[
+    "Hi. Are you looking for a particular line?|你好。你在找哪条线吗？",
+    "I'm going to Central Station. Do I need to transfer?|我要去中央车站。需要换乘吗？",
+    "Yes. Take the Red Line to Park Street, then switch to the Green Line.|需要。坐红线到公园街站，再换乘绿线。",
+    "Which direction do I take on the Green Line?|换到绿线之后该坐哪个方向？",
+    "Take the train toward Riverside. It's two stops from there.|坐往河滨站方向的车。换乘后再坐两站就到。",
+    "Do I have to pay again when I transfer?|换乘的时候需要再付钱吗？",
+    "No, just stay inside the gates and follow the green signs.|不用，别出闸，跟着绿色标志走就好。",
+    "Got it. I'll change at Park Street and head toward Riverside.|明白了。我在公园街站换乘，坐往河滨站方向的车。"
+  ],[
+    ["I'm going to ___. Do I need to transfer?","问去联合广场需不需要换乘","I'm going to Union Square. Do I need to transfer?"],
+    ["Which direction do I take on ___?","询问蓝线应该坐哪个方向","Which direction do I take on the Blue Line?"],
+    ["Do I have to ___ when I transfer?","问换乘的时候是否要重新刷卡","Do I have to tap my card again when I transfer?"]
+  ],["说清目的地并询问换乘路线","核实换乘车站和乘车方向","询问换乘是否另收费"]],
+
+  ["在车站买往返火车票","Buying a round-trip ticket","火车站售票员","乘客",[
+    "Next, please. Where are you traveling today?|下一位。今天要去哪儿？",
+    "I'd like a round-trip ticket to Boston, please.|我想买一张去波士顿的往返票。",
+    "When would you like to come back?|您打算什么时候回来？",
+    "Sunday afternoon. What's the next train out today?|周日下午。今天下一班去程火车是几点的？",
+    "There's a local at ten and an express at ten thirty.|十点有一班站站停的普通车，十点半有一班快车。",
+    "Which one gets there first?|哪一班先到？",
+    "The express gets in at noon. The local arrives twenty minutes later.|快车中午十二点到。普通车晚二十分钟到。",
+    "I'll take the express. What track does it leave from?|我坐快车。在哪个站台上车？",
+    "Track four. Your return train leaves Boston at three on Sunday.|四号站台。您的返程车周日下午三点从波士顿发车。",
+    "That's perfect. Thank you!|时间正好。谢谢！"
+  ],[
+    ["I'd like ___ to Boston, please.","买两张去波士顿的单程票","I'd like two one-way tickets to Boston, please."],
+    ["What's the next train out ___?","问今晚六点以后下一班车的时间","What's the next train out after six tonight?"],
+    ["I'll take ___. What track does it leave from?","决定坐普通车并询问上车站台","I'll take the local. What track does it leave from?"]
+  ],["说明目的地、票种和返程时间","比较到达时间并选择车次","确认上车站台"]],
+
+  ["在柜台办理租车","Picking up a rental car","租车柜台员工","租车人",[
+    "Welcome! Do you have a reservation with us?|欢迎光临！您在我们这里有预订吗？",
+    "Yes, I booked a compact car under the name Davis.|有。我用戴维斯这个名字订了一辆小型车。",
+    "I found it. May I see your license and credit card?|找到了。能看一下您的驾照和信用卡吗？",
+    "Here you go. Is it possible to add a second driver?|给您。可以再加一位驾驶员吗？",
+    "Yes, for ten dollars a day. They'll need to show their license, too.|可以，每天十美元。另一位驾驶员也要出示驾照。",
+    "That's fine. Do I need to bring the car back with a full tank?|没问题。还车时需要加满油吗？",
+    "Yes. Please return it here by five on Monday.|需要。请在周一五点前还到这里。",
+    "Okay, we'll fill it up and have it back by five.|好的，我们会加满油，五点前把车还回来。"
+  ],[
+    ["I booked ___ under the name Davis.","告知用戴维斯的名字订了一辆 SUV","I booked an SUV under the name Davis."],
+    ["Is it possible to ___?","询问是否能多租一天","Is it possible to keep the car for one more day?"],
+    ["Do I need to bring the car back ___?","询问是否需要把车还到同一个地点","Do I need to bring the car back to the same location?"]
+  ],["提供租车预订信息","询问增加驾驶员的条件和费用","确认加油要求与还车时间"]],
+
+  ["询问停车楼收费","Checking parking rates","停车楼管理员","司机",[
+    "Hi! Are you here for the concert?|你好！是来看演唱会的吗？",
+    "Yes. How much is it to park here tonight?|是的。今晚在这里停车多少钱？",
+    "It's a flat rate of fifteen dollars until midnight.|到午夜前统一收费十五美元。",
+    "Can I leave and come back on the same ticket?|我能开出去再凭同一张票回来吗？",
+    "No, you'd have to pay again when you come back.|不能，再进来要重新付费。",
+    "Okay, I'll stay here. Where do I pay?|好的，那我就一直停这儿了。在哪儿缴费？",
+    "Use the machine by the elevators before you drive out.|开出去之前，在电梯旁边的机器上付费。",
+    "Thanks. Is there a spot close to the exit?|谢谢。出口附近有停车位吗？",
+    "There are a few open spots on level two by the ramp.|二层坡道旁边有几个空位。",
+    "Great, I'll head up there now.|好的，我现在就上去。"
+  ],[
+    ["How much is it to park here ___?","询问停一整天的价格","How much is it to park here all day?"],
+    ["Can I ___ on the same ticket?","问能否用同一张票在隔壁停车楼停车","Can I park in the garage next door on the same ticket?"],
+    ["Is there a spot close to ___?","找一个靠近电梯的车位","Is there a spot close to the elevator?"]
+  ],["询问停车价格和有效时段","确认再次入场是否收费","询问缴费地点和车位位置"]],
+
+  ["第一次用共享单车","Using bike share for the first time","共享单车服务人员","骑车人",[
+    "First time using our bikes?|第一次用我们的单车吗？",
+    "Yes. How do I unlock this bike?|对。这辆车要怎么解锁？",
+    "Open the app and scan the code on the handlebars.|打开应用，扫一下车把上的码。",
+    "That worked! Can I return it at a different station?|开了！可以在别的站点还车吗？",
+    "Yes, as long as there's an open dock.|可以，只要有空的锁车位就行。",
+    "What if all the docks are full?|要是所有锁车位都满了呢？",
+    "The app will show you the nearest station with space.|应用里会显示最近有空位的站点。",
+    "Got it. How do I know the ride has ended?|明白了。怎么知道行程已经结束了？",
+    "Push the bike into the dock and wait for the green light.|把车推进锁车位，等绿灯亮起来。",
+    "Okay, I'll watch for the green light. Thanks!|好的，我会留意绿灯的。谢谢！"
+  ],[
+    ["How do I ___?","询问如何调低座椅","How do I lower the seat?"],
+    ["Can I return it ___?","问能否在公园附近还车","Can I return it near the park?"],
+    ["What if ___?","问如果绿灯没有亮该怎么办","What if the green light doesn't come on?"]
+  ],["询问如何开锁","确认能否异地还车及没有空位时的处理办法","确认行程结束的标志"]],
+
+  ["道路封闭时问绕行路线","Finding a detour","加油站店员","司机",[
+    "Hi, do you need directions?|你好，需要问路吗？",
+    "Yes. The bridge is closed. Is there another way to get downtown?|是的。桥封了。还有别的路能去市中心吗？",
+    "You can take Lake Road and cross the river at Oak Street.|你可以走湖滨路，到橡树街过河。",
+    "Do I turn left or right when I leave here?|我从这里出去是左转还是右转？",
+    "Turn right, then take the second left onto Lake Road.|右转，然后到第二个路口左转上湖滨路。",
+    "Will that add much time to the trip?|这样会多花很多时间吗？",
+    "Maybe ten minutes. Watch for the orange detour signs.|大概十分钟。留意橙色的绕行指示牌。",
+    "Right out of here, then the second left. Thanks a lot!|出去右转，然后第二个路口左转。太感谢了！"
+  ],[
+    ["Is there another way to get ___?","询问有没有其他路线可以上高速","Is there another way to get to the freeway?"],
+    ["Do I turn left or right ___?","问过桥后是左转还是右转","Do I turn left or right after the bridge?"],
+    ["Will that add ___ to the trip?","问绕行是否会多花半小时","Will that add half an hour to the trip?"]
+  ],["解释原路线为什么走不通","询问替代路线并确认转弯方向","了解绕行需要的额外时间"]],
+
+  ["和同事商量拼车","Planning a carpool","同事","通勤者",[
+    "Are you driving to the office tomorrow?|你明天开车去公司吗？",
+    "My car's in the shop. Could I catch a ride with you?|我的车送修了。能搭你的车吗？",
+    "Sure! I'll be leaving around seven thirty.|当然！我七点半左右出发。",
+    "Would it be easier if I met you at the gas station?|我到加油站等你会不会更方便？",
+    "That would be great. Can you be there by seven forty?|那太好了。你能七点四十前到那儿吗？",
+    "Yes. I can chip in for gas, too.|能。我也可以分担油费。",
+    "Don't worry about it. Do you need a ride home as well?|不用啦。你回去也要搭车吗？",
+    "Thanks, but I'm working late. I'll take the bus home.|谢谢，不过我要加班。我坐公交回家。"
+  ],[
+    ["My car's in the shop. Could I ___?","车在修，问能否周五搭对方的车","My car's in the shop. Could I ride with you on Friday?"],
+    ["Would it be easier if I met you ___?","提议在公寓门口碰头","Would it be easier if I met you outside my apartment?"],
+    ["I can chip in for ___, too.","提出分担停车费","I can chip in for parking, too."]
+  ],["解释原因并请求搭车","商定碰头时间和地点","提出分摊费用并说明回程安排"]]
+]

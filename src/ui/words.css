@@ -1,0 +1,141 @@
+/* Inherit the typography of the sentence, including the active lyric. */
+.lyric span.word-text {
+  color: inherit;
+  opacity: 1;
+  font: inherit;
+  letter-spacing: inherit;
+}
+.word-text button.lookup-token {
+  display: inline;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+  border-radius: 0.16em;
+  letter-spacing: inherit;
+  font: inherit;
+  text-align: inherit;
+  overflow-wrap: anywhere;
+  vertical-align: baseline;
+}
+.word-text .lookup-token:is(:hover, :focus-visible, :active) {
+  background: var(--pale);
+  color: var(--deep);
+}
+dialog:has(.word-card) {
+  max-width: 410px;
+  max-height: 86dvh;
+}
+dialog:has(.word-card) h2 {
+  font-size: 28px;
+  overflow-wrap: anywhere;
+}
+.word-card .icon {
+  color: var(--teal);
+  background: var(--pale);
+}
+.word-card .icon:hover {
+  background: #d1f2e4;
+}
+.word-card .icon svg {
+  width: 20px;
+}
+.word-sound,
+.word-example,
+.word-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.word-sound {
+  color: var(--muted);
+  margin: 9px 0 16px;
+}
+.word-sound span:first-of-type {
+  font-size: 13px;
+}
+.word-sound span[lang] {
+  font-family: system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.word-sound .textlink {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.phrase-picker {
+  background: var(--soft);
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 14px;
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.word-card .phrase-picker p {
+  margin: 0 0 3px;
+  width: 100%;
+  font-size: 13px;
+}
+.phrase-picker button {
+  background: white;
+  color: var(--deep);
+  min-height: 36px;
+  padding: 4px 10px;
+  border-radius: 10px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.phrase-picker button:disabled {
+  background: var(--teal);
+  color: white;
+  opacity: 1;
+}
+.phrase-picker button:enabled:hover {
+  background: var(--pale);
+}
+.word-card .word-meaning {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+.word-meaning small {
+  color: var(--teal);
+  margin-right: 8px;
+  font-size: 12px;
+}
+.word-example {
+  justify-content: space-between;
+  gap: 16px;
+  overflow-wrap: anywhere;
+  border-top: 1px solid var(--line);
+  padding: 16px 0 6px;
+}
+.word-example strong {
+  font-weight: 550;
+  font-size: 17px;
+}
+.word-example p {
+  margin: 4px 0 0;
+  line-height: 1.55;
+}
+.word-card .textlink {
+  color: var(--teal);
+  gap: 5px;
+  vertical-align: middle;
+}
+.word-card .word-bookmark {
+  margin-top: 16px;
+}
+.word-card .word-bookmark[aria-pressed="true"] {
+  background: var(--pale);
+  color: var(--deep);
+}
+@media (max-width: 550px) {
+  dialog:has(.word-card) {
+    width: 100%;
+    max-width: none;
+    margin: auto 0 0;
+    border-radius: 24px 24px 0 0;
+    padding-bottom: var(--bottom);
+  }
+}

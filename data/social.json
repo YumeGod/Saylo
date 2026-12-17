@@ -1,0 +1,142 @@
+[
+  ["在朋友聚会上认识新人","Meeting someone at a party","聚会来宾","新朋友",[
+    "Hi, I don't think we've met. I'm Maya.|你好，我们好像还没见过。我是玛雅。",
+    "Nice to meet you, Maya. I'm Alex.|很高兴认识你，玛雅。我是亚历克斯。",
+    "So, how do you know Ben?|你是怎么认识本的？",
+    "We used to work together. What about you?|我们以前是同事。你呢？",
+    "He's my cousin. Did you work with him at the bookstore?|他是我表哥。你们以前在书店一起工作吗？",
+    "Yeah, we worked the weekend shift. Do you live around here?|对，我们周末一起当班。你住这附近吗？",
+    "I just moved here from Portland. I'm still getting to know the area.|我刚从波特兰搬来，还在熟悉周边。",
+    "Welcome! I can show you a few of my favorite spots sometime.|欢迎！有空我可以带你去几个我喜欢的地方。"
+  ],[
+    ["Nice to meet you, ___.","向刚认识的乔丹打招呼","Nice to meet you, Jordan."],
+    ["We used to ___.","说你们以前是邻居","We used to be neighbors."],
+    ["I can show you ___ sometime.","提出改天带对方看看附近的公园","I can show you the park nearby sometime."]
+  ],["自我介绍","说明和聚会主人的关系","问对方一个后续问题"]],
+  ["排队时聊起天气","Small talk on a rainy day","一起排队的人","等候入场的观众",[
+    "Can you believe this rain? It was sunny ten minutes ago.|这雨也太突然了吧？十分钟前还是大晴天。",
+    "I know! I left my umbrella in the car.|就是啊！我把伞落在车里了。",
+    "There's room under mine if you want to share.|我这把伞下还有地方，要不要一起撑？",
+    "Thanks, that's really kind of you. Have you been waiting long?|谢谢，你人真好。你等很久了吗？",
+    "About fifteen minutes. I hope they open the doors soon.|大概十五分钟。希望他们快点开门。",
+    "Me too. Is this your first time seeing this band?|我也是。你是第一次看这个乐队演出吗？",
+    "No, I saw them in Chicago last year. How about you?|不是，我去年在芝加哥看过他们。你呢？",
+    "It's my first time. I've been looking forward to this all week.|我是第一次。这一周我都盼着这场演出。"
+  ],[
+    ["I left ___ in the car.","说把外套落在了车里","I left my jacket in the car."],
+    ["Have you been ___ long?","问对方在这里住了很久吗","Have you been living here long?"],
+    ["Is this your first time ___?","问对方是不是第一次来这个音乐节","Is this your first time coming to this festival?"]
+  ],["回应对方关于天气的话题","感谢对方提供帮助","聊聊这次演出和自己的期待"]],
+  ["邀请朋友参加聚餐","Inviting a friend to a potluck","朋友","聚餐组织者",[
+    "Hey, what's up? You said you had plans for Sunday?|嘿，怎么啦？你说周日有安排？",
+    "I'm having a few friends over for a potluck. Want to join us?|我请了几个朋友来自家聚餐，每人带道菜。你想来吗？",
+    "I'd love to! What time should I come?|好啊！几点过去？",
+    "We're starting around six at my place.|大概六点开始，在我家。",
+    "What should I bring? I can make pasta salad.|要带点什么？我可以做意面沙拉。",
+    "That sounds perfect. Could you make it without nuts?|太好了。能不放坚果吗？",
+    "Sure. Is someone allergic?|可以啊。有人过敏吗？",
+    "Yeah, my friend Kim is. Thanks for checking!|对，我朋友金对坚果过敏。谢谢你特意问！"
+  ],[
+    ["I'm having a few friends over for ___.","说请了几个朋友来家里吃早午餐","I'm having a few friends over for brunch."],
+    ["We're starting ___ at my place.","告诉朋友周六下午两点在自己家开始","We're starting at two on Saturday at my place."],
+    ["Could you make it without ___?","问朋友做菜能不能不放洋葱","Could you make it without onions?"]
+  ],["发出邀请并解释聚餐形式","说清时间和地点","商量要带的食物和饮食限制"]],
+  ["婉拒邀请并另约时间","Taking a rain check","朋友","受邀者",[
+    "A few of us are going bowling tonight. Are you in?|我们几个今晚要去打保龄球。你来吗？",
+    "I'd love to, but I already have dinner plans.|我挺想去的，但晚饭已经有约了。",
+    "No worries. We're going again on Friday if you're free.|没事。你有空的话，我们周五还会去。",
+    "Friday might work. What time are you meeting up?|周五应该可以。你们几点碰面？",
+    "Around seven, at the place near the mall.|七点左右，在商场附近那家。",
+    "Could we make it seven thirty? I get off work at seven.|能改到七点半吗？我七点才下班。",
+    "Sure, I'll let everyone know. Do you need a ride?|可以，我告诉大家。要我来接你吗？",
+    "Thanks, but I'll drive over after work. See you Friday!|谢谢，不过我下班后直接开车过去。周五见！"
+  ],[
+    ["I'd love to, but ___.","说你想去，但今晚得上班","I'd love to, but I have to work tonight."],
+    ["___ might work.","说下周末应该可以","Next weekend might work."],
+    ["Could we make it ___?","提议把时间改到周日下午","Could we make it Sunday afternoon?"]
+  ],["礼貌拒绝并简短解释原因","另约一个双方都有空的时间","确认碰面安排"]],
+  ["偶遇许久不见的朋友","Catching up with an old friend","老朋友","偶遇朋友的人",[
+    "Jamie? Wow, it's been ages! How have you been?|杰米？天哪，好久不见！你过得怎么样？",
+    "Pretty good! I just started a new job downtown.|挺好的！我刚在市中心找了份新工作。",
+    "That's great! What are you doing now?|太好了！你现在做什么工作？",
+    "I'm working at a design studio. Are you still teaching?|我在一家设计工作室上班。你还在教书吗？",
+    "Yeah, but I teach fourth grade now. The kids keep me busy.|对，不过现在教四年级。孩子们让我忙个不停。",
+    "I bet! We should grab coffee and catch up soon.|想也是！咱们改天得找个时间喝咖啡叙叙旧。",
+    "Definitely. Do you still have my number?|一定。你还有我的电话吗？",
+    "I think so. I'll text you tonight so you have mine, too.|应该有。我今晚给你发条短信，这样你也有我的号码了。"
+  ],[
+    ["I just ___.","说自己刚搬进新公寓","I just moved into a new apartment."],
+    ["Are you still ___?","问对方是否还在学西班牙语","Are you still learning Spanish?"],
+    ["We should ___ and catch up soon.","提议近期一起吃个午饭叙旧","We should get lunch and catch up soon."]
+  ],["分享一件近况","追问朋友的近况","提出下次见面并确认联系方式"]],
+  ["在公园和狗主人搭话","Chatting with a dog owner","狗主人","公园游客",[
+    "Oh, sorry! He likes to say hi to everyone.|哎呀，不好意思！它见谁都想打个招呼。",
+    "That's okay! He's adorable. Is it okay if I pet him?|没事！它太可爱了。我能摸摸它吗？",
+    "Sure. He loves a good scratch behind the ears.|可以。它最喜欢别人挠它耳朵后面。",
+    "What's his name?|它叫什么名字？",
+    "Biscuit. We got him from a shelter last spring.|叫饼干。我们去年春天从收容所领养了它。",
+    "How old is he? He has so much energy!|它几岁了？精力好旺盛啊！",
+    "He's about three. Do you have a dog, too?|大概三岁。你也养狗吗？",
+    "Not yet, but I'd love to adopt one someday.|还没，不过以后我也想领养一只。"
+  ],[
+    ["Is it okay if I ___?","问能不能给狗拍张照片","Is it okay if I take a picture of him?"],
+    ["What's ___?","问它最喜欢什么玩具","What's his favorite toy?"],
+    ["I'd love to ___ someday.","说自己将来想在收容所做志愿者","I'd love to volunteer at a shelter someday."]
+  ],["摸狗前征求主人同意","询问狗的名字和年龄","聊聊自己养宠物的想法"]],
+  ["向朋友借露营装备","Borrowing camping gear","朋友","准备露营的人",[
+    "I heard you're going camping this weekend. Are you all set?|听说你周末要去露营。都准备好了吗？",
+    "Almost. Do you still have that big cooler?|差不多了。你那个大保温箱还在吗？",
+    "Yeah, it's in the garage. Do you want to borrow it?|在，放车库了。你想借吗？",
+    "If you don't mind. Could I pick it up on Friday evening?|你方便的话我想借一下。周五傍晚去拿可以吗？",
+    "Sure. I'll need it back for a picnic on Monday.|可以。我周一野餐要用，到时得还给我。",
+    "I'll bring it back on Sunday night, all cleaned out.|我周日晚上就还给你，会把里面收拾干净的。",
+    "Great. Do you need any ice packs to go with it?|好。还需要几个配套的冰袋吗？",
+    "That would be great. Thanks for helping me out!|那太好了。谢谢你帮忙！"
+  ],[
+    ["Do you still have ___?","问朋友那顶双人帐篷还在不在","Do you still have that two-person tent?"],
+    ["Could I pick it up ___?","问明天早上能不能去拿","Could I pick it up tomorrow morning?"],
+    ["I'll bring it back ___.","承诺周一中午之前归还","I'll bring it back by noon on Monday."]
+  ],["询问能否借用一件露营装备","约定取用和归还时间","对朋友的帮助表示感谢"]],
+  ["祝贺朋友搬进新家","Celebrating a friend's new place","刚搬家的朋友","来访的朋友",[
+    "Come on in! Sorry about all the boxes.|快进来！东西还都装在箱子里，不好意思。",
+    "Don't worry about it. Congrats on the new place!|没关系。恭喜你搬新家！",
+    "Thanks! We finally got the keys on Tuesday.|谢谢！我们周二终于拿到钥匙了。",
+    "I love how much light you get in here. Is that a balcony out there?|我好喜欢这儿的采光。外面那个是阳台吗？",
+    "It is! I'm thinking of growing herbs out there.|对啊！我想在那儿种点香草。",
+    "That's perfect. I brought you a little basil plant.|那太巧了。我给你带了盆小罗勒。",
+    "No way! That's exactly what I wanted.|真的啊！这正是我想要的。",
+    "I'm glad you like it. Need a hand unpacking?|你喜欢就好。拆箱收拾需要帮忙吗？"
+  ],[
+    ["Congrats on ___!","祝贺朋友找到新工作","Congrats on the new job!"],
+    ["I love ___ in here.","夸房间里的木地板很漂亮","I love the wood floors in here."],
+    ["Need a hand ___?","问对方搬沙发要不要帮忙","Need a hand moving the couch?"]
+  ],["祝贺朋友搬新家","夸一处自己欣赏的细节","送上小礼物并主动提出帮忙"]],
+  ["做客结束时道别","Saying goodbye after dinner","主人","做客的朋友",[
+    "Would you like another slice of pie?|再来一块派吗？",
+    "No thanks, I'm full. That was delicious!|不用了，谢谢，我吃饱了。真好吃！",
+    "I'm glad you liked it. It's my grandma's recipe.|很高兴你喜欢。是按我奶奶的食谱做的。",
+    "Could you send me the recipe sometime? I'd love to try it.|有空能把食谱发给我吗？我也想试试。",
+    "Of course. Are you staying for a game of cards?|当然。你要留下来打会儿牌吗？",
+    "I wish I could, but I should get going. I have an early train tomorrow.|我倒是想留下来，不过我该走了。我明天要赶早班火车。",
+    "Fair enough. Let me get your coat.|也是。我去给你拿外套。",
+    "Thanks for having me. Dinner's on me next time!|谢谢款待。下次我请客！"
+  ],[
+    ["No thanks, I'm ___.","婉拒咖啡，说明你正准备走","No thanks, I'm about to leave."],
+    ["Could you send me ___ sometime?","请对方有空把今晚的照片发来","Could you send me the photos from tonight sometime?"],
+    ["I wish I could, but ___.","表示很想留下，但得赶末班车","I wish I could, but I have to catch the last bus."]
+  ],["回应主人添餐的邀请并称赞食物","解释为什么要先走","感谢招待并提出下次回请"]],
+  ["打电话告诉朋友会迟到","Calling to say you'll be late","等候的朋友","迟到的人",[
+    "Hey, I'm outside the theater. Are you close?|嗨，我在剧院门口了。你快到了吗？",
+    "I'm so sorry. I'm running about fifteen minutes late.|真不好意思。我要晚到十五分钟左右。",
+    "Oh, did you get stuck in traffic?|啊，堵车了吗？",
+    "Yeah, there's a game downtown and the streets are packed.|对，市中心有比赛，路上堵得厉害。",
+    "The show starts at eight. Do you think you'll make it?|演出八点开始。你觉得来得及吗？",
+    "I should be there by seven fifty. Go ahead and get in line.|我应该七点五十前能到。你先去排队吧。",
+    "Okay, I'll wait for you by the ticket window once I get through.|好，我排完队就在售票窗口旁等你。",
+    "Sounds good. I'll call you when I get there.|好的。我到了给你打电话。"
+  ],[
+    ["I'm running about ___ late.","说明大约会迟到十分钟","I'm running about ten minutes late."],
+    ["I should be there by ___.","预计六点一刻前赶到","I should be there by six fifteen."],
+    ["Go ahead and ___.","让朋友先点餐","Go ahead and order."]
+  ],["道歉并解释迟到原因","告知预计到达时间","和朋友确认新的碰面安排"]]
+]

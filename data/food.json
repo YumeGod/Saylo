@@ -1,0 +1,153 @@
+[
+  ["在咖啡店点单","Ordering coffee","咖啡师","顾客",[
+    "Hi! What can I get for you?|你好！想喝点什么？",
+    "Could I get an iced latte, please?|可以给我来杯冰拿铁吗？",
+    "Sure! What size would you like?|好的！要多大杯的？",
+    "A medium, please.|中杯，谢谢。",
+    "Would you like regular milk or oat milk?|要普通牛奶还是燕麦奶？",
+    "I'll go with oat milk.|我要燕麦奶。",
+    "Sounds good. Is that for here or to go?|好。在这儿喝还是带走？",
+    "To go, please.|带走，谢谢。",
+    "Great. Can I get a name for the order?|好的。方便说一下名字吗？待会儿叫您取餐。",
+    "It's Alex. Thanks!|我叫亚历克斯。谢谢！"
+  ],[
+    ["Could I get ___, please?","点一杯热巧克力","Could I get a hot chocolate, please?"],
+    ["A ___, please.","改点一杯小杯的","A small, please."],
+    ["I'll go with ___.","选择普通牛奶","I'll go with regular milk."]
+  ],["点一杯饮料并说明杯型","选择奶的种类","说明堂食还是外带"]],
+
+  ["打电话订餐厅","Booking a table","餐厅接待员","订位客人",[
+    "Good afternoon, River Grill. How can I help?|下午好，这里是河畔餐厅。有什么能帮您？",
+    "I'd like to book a table for four this Friday.|我想订这周五的四人桌。",
+    "What time were you thinking?|您想订几点的？",
+    "Do you have anything around seven?|七点左右还有位子吗？",
+    "We're full at seven, but we have six thirty or eight.|七点订满了，六点半或者八点还有位子。",
+    "Six thirty works for us. Could we sit outside?|六点半我们可以。能坐室外吗？",
+    "We have a table on the patio. What name should I put it under?|露台还有一桌。预订留什么名字？",
+    "Lee, L-E-E.|留 Lee，拼作 L-E-E。"
+  ],[
+    ["I'd like to book a table for ___.","预订周六晚上的双人桌","I'd like to book a table for two on Saturday night."],
+    ["Do you have anything around ___?","询问八点半左右是否有空位","Do you have anything around eight thirty?"],
+    ["Could we sit ___?","询问能否坐在窗边","Could we sit by the window?"]
+  ],["说清订位人数、日期和时间","商定一个可选时间","提出座位偏好并留下名字"]],
+
+  ["在熟食店定制三明治","Building a sandwich","熟食店店员","顾客",[
+    "Who's next? What can I make for you?|下一位！想来点什么？",
+    "Can I get the turkey sandwich on whole wheat?|我要火鸡三明治，面包能用全麦的吗？",
+    "Sure. Do you want that toasted?|好。要烤一下吗？",
+    "Yes, please. Could you leave off the onions?|要的。能不放洋葱吗？",
+    "No problem. It comes with mayo. Is that okay?|没问题。里面有蛋黄酱，可以吗？",
+    "Can I have mustard instead of mayo?|可以把蛋黄酱换成芥末酱吗？",
+    "You got it. Anything else on there?|行。还要在里面加点什么吗？",
+    "Just some extra pickles, please.|多加点酸黄瓜就行。"
+  ],[
+    ["Can I get the turkey sandwich on ___?","把三明治的面包换成白面包","Can I get the turkey sandwich on white bread?"],
+    ["Could you leave off ___?","请店员别放番茄","Could you leave off the tomatoes?"],
+    ["Can I have ___ instead of mayo?","想用牛油果代替蛋黄酱","Can I have avocado instead of mayo?"]
+  ],["选定三明治、面包和是否烘烤","要求去掉一种配料","把一种酱换成另一种"]],
+
+  ["早午餐怎么点蛋","Ordering eggs at brunch","服务员","用餐客人",[
+    "Are you ready to order, or do you need a minute?|现在可以点餐了吗，还是再看一会儿？",
+    "I'm ready. I'll have the breakfast special.|可以点了。我要早餐特餐。",
+    "How would you like your eggs?|鸡蛋想怎么做？",
+    "I'd like them scrambled, please.|请做成炒蛋。",
+    "That comes with toast and a choice of bacon or sausage.|套餐配吐司，培根和香肠二选一。",
+    "I'll take the bacon. Can I get a side of fruit, too?|我要培根。还可以加一份水果吗？",
+    "Sure. The fruit is three dollars extra. Any coffee?|可以。水果另加三美元。来杯咖啡吗？",
+    "Just water for now, thanks.|暂时只要水，谢谢。"
+  ],[
+    ["I'll have ___.","点一份蓝莓煎饼","I'll have the blueberry pancakes."],
+    ["I'd like them ___, please.","想要两面煎、蛋黄流心的鸡蛋","I'd like them over easy, please."],
+    ["Can I get a side of ___, too?","再点一小份薯饼","Can I get a side of hash browns, too?"]
+  ],["选一份早餐并说清鸡蛋做法","选择配菜并加点一份小食","回应饮料选择"]],
+
+  ["询问菜品的辣度","Checking the spice level","服务员","用餐客人",[
+    "Do you have any questions about the menu?|菜单上有什么想问的吗？",
+    "How spicy is the green curry?|绿咖喱有多辣？",
+    "It's pretty hot. We can make it a little milder.|挺辣的。我们可以做得稍微清淡一些。",
+    "I can't handle much heat. What would you recommend?|我不太能吃辣。你推荐什么？",
+    "The chicken noodles are mild, and you can add your own chili oil.|鸡肉面不怎么辣，你可以自己加辣椒油。",
+    "That sounds good. Could I get the chili oil on the side?|听起来不错。辣椒油能另外装吗？",
+    "Of course. Would you like the small or the large bowl?|当然。你要小碗还是大碗？",
+    "I'll try the small one, thanks.|我先试试小碗的，谢谢。"
+  ],[
+    ["How spicy is ___?","问这款汤有多辣","How spicy is this soup?"],
+    ["I can't handle much ___.","说自己不太能吃大蒜","I can't handle much garlic."],
+    ["Could I get ___ on the side?","请把沙拉酱另放","Could I get the dressing on the side?"]
+  ],["询问某道菜的辣度","表达口味偏好并请对方推荐","选定菜品并要求调料另放"]],
+
+  ["电话订外带披萨","Ordering pizza for pickup","披萨店店员","顾客",[
+    "Thanks for calling Joe's Pizza. Pickup or delivery?|谢谢致电乔氏披萨。自取还是外送？",
+    "Pickup, please. I'd like a large pizza.|自取。我要一个大披萨。",
+    "What toppings would you like?|想加什么配料？",
+    "Can we do half pepperoni and half cheese?|可以一半意式辣香肠，一半芝士吗？",
+    "Sure. Thin crust or regular?|可以。薄底还是普通饼底？",
+    "Thin crust, please. How long will it take?|薄底。大概得等多久？",
+    "About twenty minutes. Can I get your name?|大约二十分钟。怎么称呼您？",
+    "It's Jordan. I'll be there around six.|我叫乔丹。我六点左右过去。"
+  ],[
+    ["I'd like ___.","点两个中号披萨","I'd like two medium pizzas."],
+    ["Can we do half ___ and half cheese?","想要一半蘑菇一半芝士","Can we do half mushroom and half cheese?"],
+    ["I'll be there around ___.","告诉店员七点一刻左右来取餐","I'll be there around seven fifteen."]
+  ],["说明自取并选择披萨大小","定好两种配料和饼底","询问等待时间并留下取餐名字"]],
+
+  ["取餐时发现漏单","Reporting a missing item","快餐店店员","取餐顾客",[
+    "Hi there. Are you picking up an order?|你好，是来取餐的吗？",
+    "I just picked mine up, but I think something's missing.|我刚取完，但好像少了点东西。",
+    "Sorry about that. What did you order?|真抱歉。您点了什么？",
+    "I ordered two burgers and a large order of fries.|我点了两个汉堡和一份大薯条。",
+    "Did you get both burgers?|两个汉堡都拿到了吗？",
+    "Yes, but the fries aren't in the bag. Here's my receipt.|是的，但袋子里没有薯条。这是我的小票。",
+    "I see it. We'll make you a fresh batch. Can you wait three minutes?|看到了。我们给您现炸一份。能稍等三分钟吗？",
+    "Sure, I can wait. Thanks for checking.|可以，我能等。谢谢你帮我核对。"
+  ],[
+    ["I just picked mine up, but ___.","说明刚取的餐似乎不是自己的","I just picked mine up, but I think it's the wrong order."],
+    ["I ordered ___.","告诉店员点了一份沙拉和两杯茶","I ordered a salad and two teas."],
+    ["Yes, but ___ aren't in the bag.","说明袋子里少了两块饼干","Yes, but the two cookies aren't in the bag."]
+  ],["说明刚取的餐有遗漏","核对订单并指出少了什么","回应店员的补救方案"]],
+
+  ["买一打贝果带去公司","Picking up bagels for work","面包店店员","顾客",[
+    "Good morning! What would you like today?|早上好！今天想买些什么？",
+    "Could I get a dozen bagels for the office?|我想给办公室买一打贝果，可以吗？",
+    "Of course. Do you want a mix?|当然。口味要混搭吗？",
+    "Yes. Can you make half of them plain?|要。一半能选原味的吗？",
+    "Sure. How about three sesame and three everything bagels for the rest?|可以。剩下的三个芝麻口味、三个综合香料口味怎么样？",
+    "Perfect. Could you slice them for me?|正好。能帮忙把它们都切开吗？",
+    "Absolutely. Do you need any cream cheese?|当然。需要奶油奶酪吗？",
+    "I'll take two tubs of plain cream cheese.|来两盒原味奶油奶酪。"
+  ],[
+    ["Could I get ___ for the office?","给办公室买半打松饼","Could I get half a dozen muffins for the office?"],
+    ["Can you make half of them ___?","想让其中一半是芝麻口味","Can you make half of them sesame?"],
+    ["Could you ___ for me?","请店员把贝果分开装袋","Could you bag them separately for me?"]
+  ],["说清要买多少个贝果","商量不同口味的数量","提出切开或包装要求并选择抹酱"]],
+
+  ["在冰淇淋店试口味","Sampling ice cream","冰淇淋店店员","顾客",[
+    "Have you tried our new flavors yet?|你尝过我们的新口味了吗？",
+    "Not yet. Could I try the salted caramel?|还没有。我能尝尝海盐焦糖味吗？",
+    "Here you go. What do you think?|给你。觉得怎么样？",
+    "It's a little too sweet for me. Do you have anything fruity?|对我来说有点太甜了。有水果味的吗？",
+    "We have mango sorbet and strawberry ice cream.|我们有芒果雪葩和草莓冰淇淋。",
+    "I'll have one scoop of each, please.|每种给我来一球吧。",
+    "Would you like that in a cup or a cone?|要杯装还是甜筒？",
+    "In a cup, please. Could I get two spoons?|杯装，能给我两把勺子吗？"
+  ],[
+    ["Could I try ___?","问能否试吃薄荷巧克力碎口味","Could I try the mint chocolate chip?"],
+    ["It's a little too ___ for me.","说这个口味对自己来说有点酸","It's a little too sour for me."],
+    ["I'll have ___, please.","要两球香草冰淇淋","I'll have two scoops of vanilla, please."]
+  ],["请求试吃一种口味","描述感受并询问其他选择","选定口味、球数和容器"]],
+
+  ["和朋友分开结账","Splitting the check","服务员","用餐客人",[
+    "Can I get you anything else tonight?|今晚还需要点什么吗？",
+    "We're all set, thanks. Could we get the check?|都吃好了，谢谢。能麻烦你拿一下账单吗？",
+    "Sure. Is that all on one check?|好的。一起结账吗？",
+    "Could we get separate checks, please?|能分开结吗？",
+    "Of course. Who had the salmon?|当然。三文鱼是哪位点的？",
+    "I had the salmon and the iced tea. My friend had the pasta.|我点了三文鱼和冰茶。我朋友点了意面。",
+    "Got it. What about the appetizer you shared?|明白了。那你们一起吃的前菜怎么算？",
+    "You can put that on my check. Thanks!|那道算在我的账上就好。谢谢！"
+  ],[
+    ["Could we get ___?","请服务员拿一个打包盒","Could we get a box to go?"],
+    ["I had ___.","说清自己点的是牛排和柠檬水","I had the steak and the lemonade."],
+    ["You can put ___ on my check.","让服务员把两杯饮料都算在自己的账上","You can put both drinks on my check."]
+  ],["请服务员分开结账","说清各自点了哪些菜","安排共享菜品由谁付款"]]
+]

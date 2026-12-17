@@ -1,0 +1,153 @@
+[
+  ["试穿外套换尺码","Trying on a jacket","服装店店员","顾客",[
+    "Hi! Are you finding everything okay?|你好！想找的东西都找到了吗？",
+    "I like this jacket. Can I try it on?|我喜欢这件外套。可以试穿吗？",
+    "Sure. The fitting rooms are right behind you.|当然。试衣间就在你身后。",
+    "Thanks. Do you have this in a medium, too?|谢谢。这件有中码的吗？",
+    "Let me check. Is the small too tight?|我找找看。小码太紧了吗？",
+    "It's a bit tight in the shoulders.|肩膀那里有点紧。",
+    "Here's a medium in navy. How does that feel?|这有件藏青色的中码。穿上感觉怎么样？",
+    "Much better. I'll take this one.|好多了。我要这件。"
+  ],[
+    ["I like ___. Can I try it on?","表达喜欢这件毛衣并询问能否试穿","I like this sweater. Can I try it on?"],
+    ["Do you have this in ___, too?","再问问有没有大码","Do you have this in a large, too?"],
+    ["It's a bit tight ___.","说这件衣服腰部有点紧","It's a bit tight around the waist."]
+  ],["提出试穿请求","解释哪里不合身并换尺码","试穿后说明是否购买"]],
+
+  ["挑选适合走路的鞋","Choosing walking shoes","鞋店店员","顾客",[
+    "What kind of shoes are you looking for?|你在找什么样的鞋？",
+    "I need something comfortable for long walks.|我想找双适合长时间走路的舒适鞋子。",
+    "These have good support. What size do you usually wear?|这双支撑性很好。你平时穿多大码？",
+    "I'm usually a women's eight. Do these run small?|我一般穿女鞋八码。这款偏小吗？",
+    "A little. I'd try an eight and a half.|有一点。建议你试试八码半。",
+    "Do they come in a wide fit?|这款有宽版的吗？",
+    "They do. Here's a wide pair in your size. Try walking around a bit.|有。这双宽版是你要的尺码。走几步试试。",
+    "These feel great. How much are they?|穿起来很舒服。多少钱？"
+  ],[
+    ["I need something comfortable for ___.","想找一双适合站着上班穿的舒适鞋子","I need something comfortable for standing at work."],
+    ["I'm usually ___.","说明你平时穿男鞋九码半","I'm usually a men's nine and a half."],
+    ["Do they come in ___?","问这双鞋有没有纯黑色","Do they come in solid black?"]
+  ],["说明买鞋的用途和日常尺码","询问版型或宽度","试穿后询价"]],
+
+  ["超市里找商品","Finding groceries","超市员工","顾客",[
+    "You look a little lost. Can I help you find something?|你好像在找东西。需要帮忙吗？",
+    "Yes, where can I find the almond milk?|是的，请问杏仁奶在哪儿？",
+    "The cold kind is next to the yogurt in the back.|冷藏的在后面，酸奶旁边。",
+    "I'm looking for the kind that comes in a box.|我想找常温盒装的那种。",
+    "Oh, that's in aisle six, across from the cereal.|哦，那种在六号过道，麦片对面。",
+    "Great, thanks. Do you carry unsweetened almond milk?|好的，谢谢。有卖无糖杏仁奶吗？",
+    "Yes. Look for the blue cartons on the bottom shelf.|有。找最下面一层的蓝色盒子。",
+    "Got it. Aisle six, bottom shelf. Thanks for your help!|明白了。六号过道，最下面一层。谢谢帮忙！"
+  ],[
+    ["Where can I find ___?","询问花生酱在哪儿","Where can I find the peanut butter?"],
+    ["I'm looking for the kind that ___.","说明想找罐装的那种","I'm looking for the kind that comes in a can."],
+    ["Do you carry ___?","问有没有卖不含咖啡因的咖啡","Do you carry decaf coffee?"]
+  ],["询问商品位置","描述想找的包装和口味","向对方确认过道或货架位置"]],
+
+  ["结账时使用优惠券","Using a coupon at checkout","收银员","顾客",[
+    "Did you find everything you needed today?|今天要买的东西都找到了吗？",
+    "Yes, thanks. Can I use this coupon for the coffee?|是的，谢谢。这张优惠券能用来买咖啡吗？",
+    "Let's see. It's five dollars off when you spend twenty on coffee.|我看看。这张是咖啡满二十美元减五美元。",
+    "How much am I short?|还差多少钱才够？",
+    "Just two dollars. A small bag of beans would put you over twenty.|只差两美元。再买一小袋咖啡豆就满二十了。",
+    "I'll add this bag, then. Did the coupon go through?|那我再加这袋。优惠券用上了吗？",
+    "Yes, it took five dollars off. Would you like a receipt?|是的，已经减了五美元。要小票吗？",
+    "Yes, please. I'll pay by card.|要，谢谢。我刷卡。"
+  ],[
+    ["Can I use this coupon for ___?","问优惠券能否用于打折商品","Can I use this coupon for items on sale?"],
+    ["I'll add ___, then.","决定再买两盒茶包","I'll add two boxes of tea, then."],
+    ["I'll pay ___.","告诉收银员你想付现金","I'll pay in cash."]
+  ],["询问优惠券的适用条件","核对差额并决定是否加购","确认折扣生效并说明付款方式"]],
+
+  ["退掉有瑕疵的背包","Returning a faulty backpack","退货柜台员工","顾客",[
+    "Hi. Are you here for a return or an exchange?|你好。是想退货还是换货？",
+    "I'd like to return this backpack.|我想退掉这个背包。",
+    "Was there a problem with it?|有什么问题吗？",
+    "The zipper broke the first time I used it.|第一次用的时候拉链就坏了。",
+    "I'm sorry to hear that. Do you have the receipt?|真抱歉。你有小票吗？",
+    "I have the email receipt. Will that work?|我有电子邮件里的收据。可以用吗？",
+    "Yes. Would you like store credit or a refund to your card?|可以。想退到店内购物余额还是退回卡上？",
+    "Could you put it back on my card, please?|麻烦退回我的卡上。"
+  ],[
+    ["I'd like to return ___.","想退掉这双靴子","I'd like to return these boots."],
+    ["The ___ broke the first time I used it.","说明第一次用时提手就坏了","The handle broke the first time I used it."],
+    ["I have ___. Will that work?","问能否用小票的照片办理退货","I have a photo of the receipt. Will that work?"]
+  ],["说明想退掉什么商品","描述商品的具体问题并提供凭证","选择退款方式"]],
+
+  ["给收到的礼物换颜色","Exchanging a gift","店员","收礼人",[
+    "How can I help you today?|今天有什么能帮您的？",
+    "I got this scarf as a gift. Could I exchange it for a different color?|这是别人送我的围巾。能换个颜色吗？",
+    "Sure. Did it come with a gift receipt?|可以。里面有附礼品小票吗？",
+    "Yes, it's in the box. Do you have it in gray?|有，在盒子里。你们有灰色的吗？",
+    "We're out of gray here, but our downtown store has one.|我们店灰色卖完了，不过市中心那家店还有一条。",
+    "Could you put it on hold for me?|可以帮我预留吗？",
+    "They can hold it until closing tomorrow. What name should I give them?|那家店可以留到明天关门。该留您的什么名字？",
+    "Please put it under Morgan. I'll stop by tomorrow morning.|请留摩根这个名字。我明早过去。"
+  ],[
+    ["I got ___ as a gift.","告诉店员这件卫衣是别人送的礼物","I got this hoodie as a gift."],
+    ["Could I exchange it for ___?","问能否换成小一码的","Could I exchange it for a smaller size?"],
+    ["I'll stop by ___.","告诉店员今天下班后去取","I'll stop by after work today."]
+  ],["说明要换的礼物并询问颜色","请另一家店预留商品","留下名字和取货时间"]],
+
+  ["到店领取网购订单","Picking up an online order","取货柜台员工","顾客",[
+    "Welcome! What brings you in today?|欢迎光临！今天来办什么？",
+    "I'm here to pick up an online order.|我来取网上下的订单。",
+    "Can I scan the barcode in your confirmation email?|我能扫一下确认邮件里的条形码吗？",
+    "My phone just died. Can you look it up by name?|我手机刚没电了。能按名字查吗？",
+    "Sure. Can I see a photo ID?|可以。能给我看一下带照片的证件吗？",
+    "Here's my driver's license. There should be two items.|这是我的驾照。应该有两件商品。",
+    "I've got the lamp, but the bulbs won't be here until Friday.|台灯到了，不过灯泡周五才到。",
+    "Can I take the lamp now and come back for the bulbs?|我能先把台灯拿走，之后再来拿灯泡吗？",
+    "Absolutely. We'll email you when they're ready.|当然可以。灯泡可以取了我们会发邮件给你。",
+    "Great. I'll keep an eye out for that email.|好的。我会留意那封邮件的。"
+  ],[
+    ["I'm here to pick up ___.","说明来取一台笔记本电脑","I'm here to pick up a laptop."],
+    ["Can you look it up by ___?","请求按手机号查询订单","Can you look it up by phone number?"],
+    ["There should be ___.","说明订单里应该有三箱东西","There should be three boxes."]
+  ],["说明来取网购订单","在无法出示条形码时提出替代查询方式","和店员商量分批取货"]],
+
+  ["比较两款耳机","Comparing headphones","电子产品店员","顾客",[
+    "Are you looking for headphones for music or for work?|您想买耳机听音乐还是工作用？",
+    "Mostly for work. What's the difference between these two pairs?|主要工作用。这两款有什么区别？",
+    "The black ones block more noise. The white ones have a better mic.|黑色的降噪更强，白色的麦克风更好。",
+    "I take a lot of calls. How long does the battery last on the white ones?|我经常接电话。白色的续航有多长？",
+    "About twenty hours. They're ninety-nine dollars this week.|大概二十个小时。这周卖九十九美元。",
+    "That's within my budget. Can I try them out?|在我的预算之内。我能试试吗？",
+    "Of course. There's a demo pair right here.|当然。这里正好有一副样机。",
+    "Thanks. I'd like to test the mic first.|谢谢。我想先试试麦克风。"
+  ],[
+    ["What's the difference between ___?","问这两款音箱有什么区别","What's the difference between these two speakers?"],
+    ["How long does the battery last on ___?","问便宜一些的那款续航多久","How long does the battery last on the cheaper model?"],
+    ["I'd like to test ___ first.","想先试一下降噪效果","I'd like to test the noise cancellation first."]
+  ],["介绍使用需求并请店员比较两款产品","询问续航并回应价格","提出试用一项具体功能"]],
+
+  ["在跳蚤市场讲价","Bargaining at a flea market","摊主","顾客",[
+    "Feel free to take a look. Those are all handmade.|随便看看。这些都是手工做的。",
+    "How much is this blue vase?|这个蓝色花瓶多少钱？",
+    "It's twenty-five dollars. The little one next to it is ten.|二十五美元。旁边小的那个十美元。",
+    "Would you take thirty for both?|两个一起三十美元可以吗？",
+    "I could do thirty-two for the pair.|两个一起我可以算你三十二美元。",
+    "That works for me. Do you take cash?|行。你收现金吗？",
+    "I do. Here's your change. Do you need a bag?|收的。这是找你的钱。需要袋子吗？",
+    "I've got a bag. Could you wrap them in paper?|我带袋子了。能用纸包一下吗？"
+  ],[
+    ["How much is ___?","问这幅画的价格","How much is this painting?"],
+    ["Would you take ___ for both?","问两个一起能不能算二十美元","Would you take twenty for both?"],
+    ["Could you wrap them ___?","请摊主把它们分开包装","Could you wrap them separately?"]
+  ],["询问两件商品的价格","提出合购价格并回应还价","确认付款和包装方式"]],
+
+  ["给朋友挑乔迁礼物","Choosing a housewarming gift","家居店店员","顾客",[
+    "Can I help you pick something out?|要我帮您挑点什么吗？",
+    "I'm looking for a housewarming gift for a friend.|我想给朋友挑一份乔迁礼物。",
+    "What does your friend like to do?|您朋友平时喜欢做什么？",
+    "She loves to cook. I'd like to stay under forty dollars.|她喜欢做饭。我希望花费控制在四十美元以内。",
+    "These wooden spoons are thirty dollars, and they come in a gift box.|这套木勺三十美元，还带礼盒。",
+    "Those look nice. Do you offer gift wrapping?|看起来不错。你们提供礼品包装吗？",
+    "We do. It's free today. Would you like a card, too?|提供。今天免费。还要贺卡吗？",
+    "Yes, please. I'll take the spoons and a blank card.|好的。我要这套勺子和一张空白贺卡。"
+  ],[
+    ["I'm looking for ___ for a friend.","给朋友挑一份毕业礼物","I'm looking for a graduation gift for a friend."],
+    ["I'd like to stay under ___.","想把预算控制在六十美元以内","I'd like to stay under sixty dollars."],
+    ["Do you offer ___?","询问是否提供当天送货服务","Do you offer same-day delivery?"]
+  ],["交代送礼场合和朋友的喜好","给出预算并选择礼物","询问包装服务并回应是否需要贺卡"]]
+]
